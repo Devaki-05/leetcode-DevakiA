@@ -1,4 +1,4 @@
-// Last updated: 21/12/2026, 11:51:12
+// Last updated: 24/12/2026, 12:31:23
 1class Solution {
 2    public int findMiddleIndex(int[] nums) {
 3        int totalSum = 0;
